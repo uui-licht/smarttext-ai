@@ -1,0 +1,147 @@
+section,field,value
+metadata,metadata.tool,SmartText AI
+metadata,metadata.generated_at,2026-11-27T17:34:25+00:00
+metadata,metadata.characters,1453
+metadata,metadata.words,241
+input_preview,input_preview,"Lahore, Pakistan - On Monday, 3 March 2025, the startup TechNova announced that it had raised $12 million in new funding led by Sequoia Capital. The company was founded by Ayesha Khan and Bilal Ahmed in 2021 and builds low-cost learning software for schools across Punjab and Sindh.
+
+Ayesha Khan said the money will be used to hire 150 engineers in Lahore and Karachi over the next two years. ""Students deserve tools that work even on slow internet connections,"" she told reporters at the Arfa Softwa"
+entities,entities[0].text,Lahore
+entities,entities[0].label,GPE
+entities,entities[1].text,Pakistan
+entities,entities[1].label,GPE
+entities,entities[2].text,Monday
+entities,entities[2].label,DATE
+entities,entities[3].text,3 March 2025
+entities,entities[3].label,DATE
+entities,entities[4].text,TechNova
+entities,entities[4].label,PRODUCT
+entities,entities[5].text,$12 million
+entities,entities[5].label,MONEY
+entities,entities[6].text,Sequoia Capital
+entities,entities[6].label,ORG
+entities,entities[7].text,Ayesha Khan
+entities,entities[7].label,PERSON
+entities,entities[8].text,Bilal Ahmed
+entities,entities[8].label,PERSON
+entities,entities[9].text,2021
+entities,entities[9].label,DATE
+entities,entities[10].text,Punjab
+entities,entities[10].label,NORP
+entities,entities[11].text,Sindh
+entities,entities[11].label,GPE
+entities,entities[12].text,Ayesha Khan
+entities,entities[12].label,PERSON
+entities,entities[13].text,150
+entities,entities[13].label,CARDINAL
+entities,entities[14].text,Lahore
+entities,entities[14].label,GPE
+entities,entities[15].text,Karachi
+entities,entities[15].label,ORG
+entities,entities[16].text,the next two years
+entities,entities[16].label,DATE
+entities,entities[17].text,the Arfa Software Technology Park
+entities,entities[17].label,ORG
+entities,entities[18].text,English
+entities,entities[18].label,LANGUAGE
+entities,entities[19].text,Urdu
+entities,entities[19].label,GPE
+entities,entities[20].text,"1,500 per month"
+entities,entities[20].label,DATE
+entities,entities[21].text,Punjab
+entities,entities[21].label,NORP
+entities,entities[22].text,TechNova
+entities,entities[22].label,PRODUCT
+entities,entities[23].text,200
+entities,entities[23].label,CARDINAL
+entities,entities[24].text,September
+entities,entities[24].label,DATE
+entities,entities[25].text,the Ministry of Education
+entities,entities[25].label,ORG
+entities,entities[26].text,early 2026
+entities,entities[26].label,DATE
+entities,entities[27].text,the Lahore University of Management Sciences
+entities,entities[27].label,ORG
+entities,entities[28].text,Pakistan
+entities,entities[28].label,GPE
+pos_counts,pos_counts.NOUN,49
+pos_counts,pos_counts.PROPN,34
+pos_counts,pos_counts.VERB,31
+pos_counts,pos_counts.ADP,29
+pos_counts,pos_counts.DET,22
+pos_counts,pos_counts.ADJ,19
+pos_counts,pos_counts.AUX,13
+pos_counts,pos_counts.NUM,11
+pos_counts,pos_counts.PRON,9
+pos_counts,pos_counts.CCONJ,9
+pos_counts,pos_counts.SCONJ,6
+pos_counts,pos_counts.ADV,6
+pos_counts,pos_counts.PART,4
+pos_counts,pos_counts.SYM,1
+sentiment,sentiment.classical.label,Neutral
+sentiment,sentiment.classical.raw_label,Positive
+sentiment,sentiment.classical.confidence,0.5208295773904464
+sentiment,sentiment.classical.probabilities.Negative,0.4792
+sentiment,sentiment.classical.probabilities.Positive,0.5208
+sentiment,sentiment.classical.model,TF-IDF + Logistic Regression
+sentiment,sentiment.classical.latency_ms,131.65
+sentiment,sentiment.transformer.label,Negative
+sentiment,sentiment.transformer.raw_label,Negative
+sentiment,sentiment.transformer.confidence,0.9656190872192383
+sentiment,sentiment.transformer.chunks,1
+sentiment,sentiment.transformer.probabilities.Negative,0.9656
+sentiment,sentiment.transformer.probabilities.Positive,0.0344
+sentiment,sentiment.transformer.model,DistilBERT (SST-2)
+sentiment,sentiment.transformer.latency_ms,2119.57
+sentiment,sentiment.agreement,False
+keywords,keywords[0].keyword,Sequoia Capital
+keywords,keywords[0].raw_score,0.003345
+keywords,keywords[0].relevance,1.0
+keywords,keywords[1].keyword,led by Sequoia
+keywords,keywords[1].raw_score,0.008419
+keywords,keywords[1].relevance,0.8968
+keywords,keywords[2].keyword,startup TechNova announced
+keywords,keywords[2].raw_score,0.009386
+keywords,keywords[2].relevance,0.8771
+keywords,keywords[3].keyword,Ayesha Khan
+keywords,keywords[3].raw_score,0.017514
+keywords,keywords[3].relevance,0.7117
+keywords,keywords[4].keyword,funding led
+keywords,keywords[4].raw_score,0.020061
+keywords,keywords[4].relevance,0.6599
+keywords,keywords[5].keyword,Software Technology Park
+keywords,keywords[5].raw_score,0.033146
+keywords,keywords[5].relevance,0.3936
+keywords,keywords[6].keyword,Bilal Ahmed
+keywords,keywords[6].raw_score,0.033573
+keywords,keywords[6].relevance,0.3849
+keywords,keywords[7].keyword,Arfa Software Technology
+keywords,keywords[7].raw_score,0.034992
+keywords,keywords[7].relevance,0.3561
+keywords,keywords[8].keyword,low-cost learning software
+keywords,keywords[8].raw_score,0.046711
+keywords,keywords[8].relevance,0.1176
+keywords,keywords[9].keyword,March
+keywords,keywords[9].raw_score,0.05249
+keywords,keywords[9].relevance,0.0
+summary,summary.extractive,"Lahore, Pakistan - On Monday, 3 March 2025, the startup TechNova announced that it had raised $12 million in new funding led by Sequoia Capital. The company was founded by Ayesha Khan and Bilal Ahmed in 2021 and builds low-cost learning software for schools across Punjab and Sindh. Ayesha Khan said the money will be used to hire 150 engineers in Lahore and Karachi over the next two years. They warned, however, that companies must keep prices low and protect student data if they want to win the trust of parents and teachers."
+telemetry,telemetry[0].task,POS+NER
+telemetry,telemetry[0].model,spaCy en_core_web_sm
+telemetry,telemetry[0].latency_ms,1108.79
+telemetry,telemetry[0].confidence,
+telemetry,telemetry[1].task,Sentiment (EN)
+telemetry,telemetry[1].model,TF-IDF + Logistic Regression
+telemetry,telemetry[1].latency_ms,131.65
+telemetry,telemetry[1].confidence,0.5208
+telemetry,telemetry[2].task,Sentiment (EN)
+telemetry,telemetry[2].model,DistilBERT (SST-2)
+telemetry,telemetry[2].latency_ms,2119.57
+telemetry,telemetry[2].confidence,0.9656
+telemetry,telemetry[3].task,Keywords
+telemetry,telemetry[3].model,YAKE
+telemetry,telemetry[3].latency_ms,1451.53
+telemetry,telemetry[3].confidence,
+telemetry,telemetry[4].task,Summary
+telemetry,telemetry[4].model,TextRank
+telemetry,telemetry[4].latency_ms,188.55
+telemetry,telemetry[4].confidence,

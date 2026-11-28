@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-11-27T16:06:41+00:00",
+  "environment": {
+    "python": "3.11.0rc2",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "CPU only"
+  },
+  "spacy_version": "3.8.18",
+  "model": "core_web_sm",
+  "model_version": "3.8.0",
+  "pos": {
+    "dataset": "UD English-EWT test (https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/master/en_ewt-ud-test.conllu)",
+    "sentences": 2077,
+    "tokens": 25094,
+    "accuracy": 0.9283,
+    "macro_precision": 0.8548,
+    "macro_recall": 0.8395,
+    "macro_f1": 0.8448,
+    "per_tag": {
+      "ADJ": {
+        "precision": 0.9473,
+        "recall": 0.844,
+        "f1": 0.8926,
+        "support": 1788
+      },
+      "ADP": {
+        "precision": 0.9245,
+        "recall": 0.9733,
+        "f1": 0.9483,
+        "support": 2025
+      },
+      "ADV": {
+        "precision": 0.9352,
+        "recall": 0.8245,
+        "f1": 0.8764,
+        "support": 1191
+      },
+      "AUX": {
+        "precision": 0.9831,
+        "recall": 0.9793,
+        "f1": 0.9812,
+        "support": 1543
+      },
+      "CCONJ": {
+        "precision": 0.9865,
+        "recall": 0.9932,
+        "f1": 0.9898,
+        "support": 736
+      },
+      "DET": {
+        "precision": 0.9951,
+        "recall": 0.9678,
+        "f1": 0.9813,
+        "support": 1897
+      },
+      "INTJ": {
+        "precision": 0.8333,
+        "recall": 0.8264,
+        "f1": 0.8299,
+        "support": 121
+      },
+      "NOUN": {
+        "precision": 0.9307,
+        "recall": 0.8824,
+        "f1": 0.9059,
+        "support": 4123
+      },
+      "NUM": {
+        "precision": 0.9416,
+        "recall": 0.9225,
+        "f1": 0.932,
+        "support": 542
+      },
+      "PART": {
+        "precision": 0.9758,
+        "recall": 0.9923,
+        "f1": 0.984,
+        "support": 649
+      },
+      "PRON": {
+        "precision": 0.9653,
+        "recall": 0.9908,
+        "f1": 0.9779,
+        "support": 2164
+      },
+      "PROPN": {
+        "precision": 0.7406,
+        "recall": 0.8848,
+        "f1": 0.8063,
+        "support": 2075
+      },
+      "PUNCT": {
+        "precision": 0.9889,
+        "recall": 0.979,
+        "f1": 0.9839,
+        "support": 3096
+      },
+      "SCONJ": {
+        "precision": 0.7178,
+        "recall": 0.7682,
+        "f1": 0.7421,
+        "support": 384
+      },
+      "SYM": {
+        "precision": 0.72,
+        "recall": 0.4779,
+        "f1": 0.5745,
+        "support": 113
+      },
+      "VERB": {
+        "precision": 0.9454,
+        "recall": 0.9643,
+        "f1": 0.9548,
+        "support": 2605
+      },
+      "X": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 42
+      }
+    },
+    "seconds": 37.78
+  },
+  "ner": {
+    "dataset": "CoNLL-2003 English test (eriktks/conll2003)",
+    "sentences": 3453,
+    "label_mapping": {
+      "PERSON": "PER",
+      "ORG": "ORG",
+      "GPE": "LOC",
+      "LOC": "LOC",
+      "FAC": "LOC",
+      "NORP": "MISC",
+      "EVENT": "MISC",
+      "PRODUCT": "MISC",
+      "WORK_OF_ART": "MISC",
+      "LANGUAGE": "MISC",
+      "LAW": "MISC"
+    },
+    "micro": {
+      "precision": 0.6559,
+      "recall": 0.545,
+      "f1": 0.5953
+    },
+    "macro": {
+      "precision": 0.6476,
+      "recall": 0.5478,
+      "f1": 0.5923
+    },
+    "micro_PER_ORG_LOC_only": {
+      "precision": 0.6532,
+      "recall": 0.5423,
+      "f1": 0.5926
+    },
+    "per_type": {
+      "PER": {
+        "precision": 0.7164,
+        "recall": 0.5875,
+        "f1": 0.6456,
+        "gold": 1617
+      },
+      "ORG": {
+        "precision": 0.4295,
+        "recall": 0.3101,
+        "f1": 0.3601,
+        "gold": 1661
+      },
+      "LOC": {
+        "precision": 0.7698,
+        "recall": 0.7296,
+        "f1": 0.7492,
+        "gold": 1668
+      },
+      "MISC": {
+        "precision": 0.6746,
+        "recall": 0.5641,
+        "f1": 0.6144,
+        "gold": 702
+      }
+    },
+    "seconds": 61.62
+  }
+}

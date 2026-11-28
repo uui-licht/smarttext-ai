@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "tool": "SmartText AI",
+    "generated_at": "2026-11-27T17:34:25+00:00",
+    "characters": 1453,
+    "words": 241
+  },
+  "input_preview": "Lahore, Pakistan - On Monday, 3 March 2025, the startup TechNova announced that it had raised $12 million in new funding led by Sequoia Capital. The company was founded by Ayesha Khan and Bilal Ahmed in 2021 and builds low-cost learning software for schools across Punjab and Sindh.\n\nAyesha Khan said the money will be used to hire 150 engineers in Lahore and Karachi over the next two years. \"Students deserve tools that work even on slow internet connections,\" she told reporters at the Arfa Softwa",
+  "entities": [
+    {
+      "text": "Lahore",
+      "label": "GPE"
+    },
+    {
+      "text": "Pakistan",
+      "label": "GPE"
+    },
+    {
+      "text": "Monday",
+      "label": "DATE"
+    },
+    {
+      "text": "3 March 2025",
+      "label": "DATE"
+    },
+    {
+      "text": "TechNova",
+      "label": "PRODUCT"
+    },
+    {
+      "text": "$12 million",
+      "label": "MONEY"
+    },
+    {
+      "text": "Sequoia Capital",
+      "label": "ORG"
+    },
+    {
+      "text": "Ayesha Khan",
+      "label": "PERSON"
+    },
+    {
+      "text": "Bilal Ahmed",
+      "label": "PERSON"
+    },
+    {
+      "text": "2021",
+      "label": "DATE"
+    },
+    {
+      "text": "Punjab",
+      "label": "NORP"
+    },
+    {
+      "text": "Sindh",
+      "label": "GPE"
+    },
+    {
+      "text": "Ayesha Khan",
+      "label": "PERSON"
+    },
+    {
+      "text": "150",
+      "label": "CARDINAL"
+    },
+    {
+      "text": "Lahore",
+      "label": "GPE"
+    },
+    {
+      "text": "Karachi",
+      "label": "ORG"
+    },
+    {
+      "text": "the next two years",
+      "label": "DATE"
+    },
+    {
+      "text": "the Arfa Software Technology Park",
+      "label": "ORG"
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE"
+    },
+    {
+      "text": "Urdu",
+      "label": "GPE"
+    },
+    {
+      "text": "1,500 per month",
+      "label": "DATE"
+    },
+    {
+      "text": "Punjab",
+      "label": "NORP"
+    },
+    {
+      "text": "TechNova",
+      "label": "PRODUCT"
+    },
+    {
+      "text": "200",
+      "label": "CARDINAL"
+    },
+    {
+      "text": "September",
+      "label": "DATE"
+    },
+    {
+      "text": "the Ministry of Education",
+      "label": "ORG"
+    },
+    {
+      "text": "early 2026",
+      "label": "DATE"
+    },
+    {
+      "text": "the Lahore University of Management Sciences",
+      "label": "ORG"
+    },
+    {
+      "text": "Pakistan",
+      "label": "GPE"
+    }
+  ],
+  "pos_counts": {
+    "NOUN": 49,
+    "PROPN": 34,
+    "VERB": 31,
+    "ADP": 29,
+    "DET": 22,
+    "ADJ": 19,
+    "AUX": 13,
+    "NUM": 11,
+    "PRON": 9,
+    "CCONJ": 9,
+    "SCONJ": 6,
+    "ADV": 6,
+    "PART": 4,
+    "SYM": 1
+  },
+  "sentiment": {
+    "classical": {
+      "label": "Neutral",
+      "raw_label": "Positive",
+      "confidence": 0.5208295773904464,
+      "probabilities": {
+        "Negative": 0.4792,
+        "Positive": 0.5208
+      },
+      "model": "TF-IDF + Logistic Regression",
+      "latency_ms": 131.65
+    },
+    "transformer": {
+      "label": "Negative",
+      "raw_label": "Negative",
+      "confidence": 0.9656190872192383,
+      "chunks": 1,
+      "probabilities": {
+        "Negative": 0.9656,
+        "Positive": 0.0344
+      },
+      "model": "DistilBERT (SST-2)",
+      "latency_ms": 2119.57
+    },
+    "agreement": false
+  },
+  "keywords": [
+    {
+      "keyword": "Sequoia Capital",
+      "raw_score": 0.003345,
+      "relevance": 1.0
+    },
+    {
+      "keyword": "led by Sequoia",
+      "raw_score": 0.008419,
+      "relevance": 0.8968
+    },
+    {
+      "keyword": "startup TechNova announced",
+      "raw_score": 0.009386,
+      "relevance": 0.8771
+    },
+    {
+      "keyword": "Ayesha Khan",
+      "raw_score": 0.017514,
+      "relevance": 0.7117
+    },
+    {
+      "keyword": "funding led",
+      "raw_score": 0.020061,
+      "relevance": 0.6599
+    },
+    {
+      "keyword": "Software Technology Park",
+      "raw_score": 0.033146,
+      "relevance": 0.3936
+    },
+    {
+      "keyword": "Bilal Ahmed",
+      "raw_score": 0.033573,
+      "relevance": 0.3849
+    },
+    {
+      "keyword": "Arfa Software Technology",
+      "raw_score": 0.034992,
+      "relevance": 0.3561
+    },
+    {
+      "keyword": "low-cost learning software",
+      "raw_score": 0.046711,
+      "relevance": 0.1176
+    },
+    {
+      "keyword": "March",
+      "raw_score": 0.05249,
+      "relevance": 0.0
+    }
+  ],
+  "summary": {
+    "extractive": "Lahore, Pakistan - On Monday, 3 March 2025, the startup TechNova announced that it had raised $12 million in new funding led by Sequoia Capital. The company was founded by Ayesha Khan and Bilal Ahmed in 2021 and builds low-cost learning software for schools across Punjab and Sindh. Ayesha Khan said the money will be used to hire 150 engineers in Lahore and Karachi over the next two years. They warned, however, that companies must keep prices low and protect student data if they want to win the trust of parents and teachers."
+  },
+  "telemetry": [
+    {
+      "task": "POS+NER",
+      "model": "spaCy en_core_web_sm",
+      "latency_ms": 1108.79,
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "task": "Sentiment (EN)",
+      "model": "TF-IDF + Logistic Regression",
+      "latency_ms": 131.65,
+      "confidence": 0.5208,
+      "extra": {}
+    },
+    {
+      "task": "Sentiment (EN)",
+      "model": "DistilBERT (SST-2)",
+      "latency_ms": 2119.57,
+      "confidence": 0.9656,
+      "extra": {}
+    },
+    {
+      "task": "Keywords",
+      "model": "YAKE",
+      "latency_ms": 1451.53,
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "task": "Summary",
+      "model": "TextRank",
+      "latency_ms": 188.55,
+      "confidence": null,
+      "extra": {}
+    }
+  ]
+}

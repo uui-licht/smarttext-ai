@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-11-28T16:54:40+00:00",
+  "environment": {
+    "python": "3.11.0rc2",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "CPU only"
+  },
+  "task": "Roman Urdu vs other Latin-script text (binary)",
+  "data": {
+    "roman_urdu": "UCI Roman Urdu Data Set (id 458), deduplicated",
+    "raw_rows": 20229,
+    "after_dedupe": 19395,
+    "negatives": "SIB-200 Latin-script languages (127) + SST-2"
+  },
+  "train_sizes": {
+    "roman_urdu": 15516,
+    "sib200_train_latin": 89027,
+    "sst2_train_sample": 20000,
+    "cnn_dm_train": 26751,
+    "cnn_dm_train_south_asia": 6751
+  },
+  "test_sizes": {
+    "roman_urdu": 3879,
+    "sib200_test_latin": 25908,
+    "sst2_validation": 872,
+    "cnn_test_random_5000": 5000,
+    "cnn_test_south_asia": 647
+  },
+  "english_news_false_positive_rate": {
+    "cnn_test_random_5000": 0.0114,
+    "cnn_test_south_asia": 0.0124
+  },
+  "english_news_false_positive_rate_previous_model": {
+    "cnn_test_random_5000": 0.0072,
+    "cnn_test_south_asia": 0.0185
+  },
+  "best_C": 16,
+  "cv_f1_by_C": {
+    "1": 0.9334,
+    "4": 0.9407,
+    "16": 0.9411
+  },
+  "grid_search_seconds": 245.1,
+  "test": {
+    "n": 30659,
+    "accuracy": 0.9943,
+    "labels": [
+      "roman_urdu",
+      "other"
+    ],
+    "precision_macro": 0.99,
+    "recall_macro": 0.9842,
+    "f1_macro": 0.9871,
+    "precision_weighted": 0.9943,
+    "recall_weighted": 0.9943,
+    "f1_weighted": 0.9943,
+    "per_class": {
+      "roman_urdu": {
+        "precision": 0.9843,
+        "recall": 0.9706,
+        "f1": 0.9774,
+        "support": 3879
+      },
+      "other": {
+        "precision": 0.9958,
+        "recall": 0.9978,
+        "f1": 0.9968,
+        "support": 26780
+      }
+    },
+    "confusion_matrix": {
+      "rows_true_cols_pred": [
+        "roman_urdu",
+        "other"
+      ],
+      "matrix": [
+        [
+          3765,
+          114
+        ],
+        [
+          60,
+          26720
+        ]
+      ]
+    }
+  },
+  "english_sst2_false_positive_rate": 0.0103,
+  "sib200_false_positive_rate_by_language_top10": {
+    "bam_Latn": 0.0147,
+    "hau_Latn": 0.0147,
+    "fuv_Latn": 0.0147,
+    "knc_Latn": 0.0147,
+    "kmb_Latn": 0.0147,
+    "nus_Latn": 0.0147,
+    "mri_Latn": 0.0147,
+    "ltz_Latn": 0.0098,
+    "nso_Latn": 0.0098,
+    "dik_Latn": 0.0098
+  },
+  "sib200_false_positive_rate_overall": 0.002,
+  "model_file": "models/roman_urdu_lid.joblib"
+}

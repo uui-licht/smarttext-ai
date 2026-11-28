@@ -1,0 +1,222 @@
+{
+  "generated_at": "2026-11-27T16:02:01+00:00",
+  "environment": {
+    "python": "3.11.0rc2",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "CPU only"
+  },
+  "dataset": "UCI Roman Urdu Data Set (id 458), https://archive.ics.uci.edu/static/public/458/roman+urdu+data+set.zip",
+  "cleaning": {
+    "raw_rows": 20229,
+    "raw_label_counts": {
+      "Neutral": 8929,
+      "Positive": 6013,
+      "Negative": 5286,
+      "Neative": 1
+    },
+    "after_dropping_empty": 20068,
+    "after_dropping_unknown_labels": 20068,
+    "after_dropping_duplicates": 19427,
+    "clean_label_counts": {
+      "Neutral": 8375,
+      "Positive": 5820,
+      "Negative": 5232
+    }
+  },
+  "split": {
+    "train": 15541,
+    "test": 3886,
+    "stratified": true,
+    "seed": 42
+  },
+  "models": {
+    "char_ngram_1_3": {
+      "best_C": 2,
+      "cv_weighted_f1_by_C": {
+        "0.5": 0.6199,
+        "1.0": 0.6287,
+        "2.0": 0.6299,
+        "4.0": 0.6255,
+        "8.0": 0.6219
+      },
+      "grid_search_seconds": 65.65,
+      "test": {
+        "n": 3886,
+        "accuracy": 0.6426,
+        "labels": [
+          "Negative",
+          "Neutral",
+          "Positive"
+        ],
+        "precision_macro": 0.6386,
+        "recall_macro": 0.6241,
+        "f1_macro": 0.629,
+        "precision_weighted": 0.6412,
+        "recall_weighted": 0.6426,
+        "f1_weighted": 0.6395,
+        "per_class": {
+          "Negative": {
+            "precision": 0.6084,
+            "recall": 0.5282,
+            "f1": 0.5654,
+            "support": 1047
+          },
+          "Neutral": {
+            "precision": 0.6513,
+            "recall": 0.7427,
+            "f1": 0.694,
+            "support": 1675
+          },
+          "Positive": {
+            "precision": 0.656,
+            "recall": 0.6014,
+            "f1": 0.6275,
+            "support": 1164
+          }
+        },
+        "confusion_matrix": {
+          "rows_true_cols_pred": [
+            "Negative",
+            "Neutral",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              553,
+              350,
+              144
+            ],
+            [
+              208,
+              1244,
+              223
+            ],
+            [
+              148,
+              316,
+              700
+            ]
+          ]
+        }
+      },
+      "single_sentence_latency_500": {
+        "n": 500,
+        "mean_ms": 2.661,
+        "median_ms": 2.555,
+        "p95_ms": 3.47,
+        "max_ms": 6.346
+      },
+      "vocabulary_size": 8037
+    },
+    "word_ngram_1_2_baseline": {
+      "best_C": 4,
+      "cv_weighted_f1_by_C": {
+        "0.5": 0.6135,
+        "1.0": 0.6312,
+        "2.0": 0.6392,
+        "4.0": 0.641,
+        "8.0": 0.6396
+      },
+      "grid_search_seconds": 109.75,
+      "test": {
+        "n": 3886,
+        "accuracy": 0.6462,
+        "labels": [
+          "Negative",
+          "Neutral",
+          "Positive"
+        ],
+        "precision_macro": 0.6395,
+        "recall_macro": 0.6424,
+        "f1_macro": 0.6407,
+        "precision_weighted": 0.6466,
+        "recall_weighted": 0.6462,
+        "f1_weighted": 0.6462,
+        "per_class": {
+          "Negative": {
+            "precision": 0.586,
+            "recall": 0.5855,
+            "f1": 0.5858,
+            "support": 1047
+          },
+          "Neutral": {
+            "precision": 0.6815,
+            "recall": 0.6579,
+            "f1": 0.6695,
+            "support": 1675
+          },
+          "Positive": {
+            "precision": 0.6509,
+            "recall": 0.6838,
+            "f1": 0.6669,
+            "support": 1164
+          }
+        },
+        "confusion_matrix": {
+          "rows_true_cols_pred": [
+            "Negative",
+            "Neutral",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              613,
+              288,
+              146
+            ],
+            [
+              292,
+              1102,
+              281
+            ],
+            [
+              141,
+              227,
+              796
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "spelling_variant_probabilities": {
+    "acha": {
+      "Negative": 0.0026,
+      "Neutral": 0.0272,
+      "Positive": 0.9702
+    },
+    "achha": {
+      "Negative": 0.0123,
+      "Neutral": 0.1464,
+      "Positive": 0.8413
+    },
+    "accha": {
+      "Negative": 0.0584,
+      "Neutral": 0.5492,
+      "Positive": 0.3924
+    },
+    "bohat acha": {
+      "Negative": 0.0065,
+      "Neutral": 0.0126,
+      "Positive": 0.9809
+    },
+    "boht acha": {
+      "Negative": 0.0132,
+      "Neutral": 0.0266,
+      "Positive": 0.9602
+    },
+    "bohot bura": {
+      "Negative": 0.507,
+      "Neutral": 0.2544,
+      "Positive": 0.2386
+    },
+    "bura": {
+      "Negative": 0.7118,
+      "Neutral": 0.2704,
+      "Positive": 0.0178
+    }
+  },
+  "model_file": "models\\roman_urdu_char_tfidf_lr.joblib"
+}

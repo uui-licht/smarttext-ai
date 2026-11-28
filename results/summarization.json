@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-11-27T17:24:07+00:00",
+  "environment": {
+    "python": "3.11.0rc2",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "CPU only"
+  },
+  "dataset": "abisee/cnn_dailymail 3.0.0 validation, 100 random articles (seed 42)",
+  "article_words_mean": 649.0,
+  "reference_words_mean": 55.4,
+  "distilbart_load_seconds": 37.09,
+  "systems": {
+    "lead3": {
+      "rouge": {
+        "rouge1": {
+          "precision": 0.3519,
+          "recall": 0.5302,
+          "f1": 0.4069
+        },
+        "rouge2": {
+          "precision": 0.1552,
+          "recall": 0.2401,
+          "f1": 0.1809
+        },
+        "rougeL": {
+          "precision": 0.22,
+          "recall": 0.3367,
+          "f1": 0.2555
+        },
+        "rougeLsum": {
+          "precision": 0.3188,
+          "recall": 0.48,
+          "f1": 0.3682
+        }
+      },
+      "compression_ratio_mean": 0.1475,
+      "summary_words_mean": 75.8
+    },
+    "textrank_3_sentences": {
+      "rouge": {
+        "rouge1": {
+          "precision": 0.3089,
+          "recall": 0.4709,
+          "f1": 0.3565
+        },
+        "rouge2": {
+          "precision": 0.119,
+          "recall": 0.1872,
+          "f1": 0.138
+        },
+        "rougeL": {
+          "precision": 0.1946,
+          "recall": 0.3043,
+          "f1": 0.226
+        },
+        "rougeLsum": {
+          "precision": 0.2783,
+          "recall": 0.4254,
+          "f1": 0.3213
+        }
+      },
+      "compression_ratio_mean": 0.153,
+      "summary_words_mean": 82.9,
+      "latency": {
+        "n": 100,
+        "mean_ms": 30.27,
+        "median_ms": 12.041,
+        "p95_ms": 18.257,
+        "max_ms": 1786.441
+      }
+    },
+    "distilbart_cnn_12_6": {
+      "rouge": {
+        "rouge1": {
+          "precision": 0.3974,
+          "recall": 0.5385,
+          "f1": 0.4466
+        },
+        "rouge2": {
+          "precision": 0.1819,
+          "recall": 0.2458,
+          "f1": 0.204
+        },
+        "rougeL": {
+          "precision": 0.2683,
+          "recall": 0.3655,
+          "f1": 0.3021
+        },
+        "rougeLsum": {
+          "precision": 0.3648,
+          "recall": 0.4942,
+          "f1": 0.41
+        }
+      },
+      "compression_ratio_mean": 0.1341,
+      "summary_words_mean": 72.8,
+      "latency": {
+        "n": 100,
+        "mean_ms": 18203.148,
+        "median_ms": 17381.666,
+        "p95_ms": 28104.003,
+        "max_ms": 29584.182
+      }
+    }
+  },
+  "example": {
+    "article_id": "bb2ebe3a731437fa82ff81ca0ef3e63d5cffccc6",
+    "reference": "Oscar-winning composer John Williams steps aside from 2016's \"Star Wars: Rogue One\"\nWilliams will also be absent on Steven Spielberg's next movie, for the first time in three decades .\nWilliams' music will still be heard on \"Star Wars: The Force Awakens\" in December .",
+    "textrank": "\"Star Wars: Rogue One,\" the recently-announced \"Star Wars\" spinoff movie starring Felicity Jones, will not include the soaring music of Oscar winner John Williams. Williams originally scored \"Star Wars\" and every other episode since then, including the upcoming \"Force Awakens\" later this year. Another upcoming Spielberg movie, \"The BFG,\" will include a Williams score.",
+    "distilbart": "\"Star Wars: Rogue One\" will not include the music of John Williams . Williams' work will also be absent from the next Steven Spielberg movie, \"Bridge of Spies\" The film's director, Gareth Edwards, worked with composer Alexandre Desplat last year on \"Godzilla\""
+  }
+}

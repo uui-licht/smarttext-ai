@@ -1,0 +1,11 @@
+[theme]
+# "Ink & Highlighter" palette (dark): ink-navy page, highlighter-yellow accent.
+# ui/theme.css adds the full styling.
+base = "dark"
+primaryColor = "#facc15"
+backgroundColor = "#0a0f24"
+secondaryBackgroundColor = "#18215a"
+textColor = "#eef0fb"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-11-27T16:06:52+00:00",
+  "environment": {
+    "python": "3.11.0rc2",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "CPU only"
+  },
+  "model": "TF-IDF (1-2 grams, sublinear, max 200k features) + LogisticRegression",
+  "train_data": "stanfordnlp/imdb train (25,000 reviews)",
+  "validation_search_macro_f1": {
+    "0.5": 0.8916,
+    "1.0": 0.898,
+    "2.0": 0.9036,
+    "4.0": 0.9044,
+    "8.0": 0.9052
+  },
+  "best_C": 8.0,
+  "train_seconds": 45.23,
+  "vocabulary_size": 200000,
+  "imdb_test": {
+    "n": 25000,
+    "accuracy": 0.906,
+    "labels": [
+      "Negative",
+      "Positive"
+    ],
+    "precision_macro": 0.906,
+    "recall_macro": 0.906,
+    "f1_macro": 0.906,
+    "precision_weighted": 0.906,
+    "recall_weighted": 0.906,
+    "f1_weighted": 0.906,
+    "per_class": {
+      "Negative": {
+        "precision": 0.9065,
+        "recall": 0.9054,
+        "f1": 0.9059,
+        "support": 12500
+      },
+      "Positive": {
+        "precision": 0.9055,
+        "recall": 0.9066,
+        "f1": 0.9061,
+        "support": 12500
+      }
+    },
+    "confusion_matrix": {
+      "rows_true_cols_pred": [
+        "Negative",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          11318,
+          1182
+        ],
+        [
+          1168,
+          11332
+        ]
+      ]
+    },
+    "batch_predict_seconds": 25.51
+  },
+  "sst2_validation_cross_domain": {
+    "n": 872,
+    "accuracy": 0.7878,
+    "labels": [
+      "Negative",
+      "Positive"
+    ],
+    "precision_macro": 0.7907,
+    "recall_macro": 0.7869,
+    "f1_macro": 0.7869,
+    "precision_weighted": 0.7903,
+    "recall_weighted": 0.7878,
+    "f1_weighted": 0.7871,
+    "per_class": {
+      "Negative": {
+        "precision": 0.8156,
+        "recall": 0.7336,
+        "f1": 0.7724,
+        "support": 428
+      },
+      "Positive": {
+        "precision": 0.7659,
+        "recall": 0.8401,
+        "f1": 0.8013,
+        "support": 444
+      }
+    },
+    "confusion_matrix": {
+      "rows_true_cols_pred": [
+        "Negative",
+        "Positive"
+      ],
+      "matrix": [
+        [
+          314,
+          114
+        ],
+        [
+          71,
+          373
+        ]
+      ]
+    }
+  },
+  "single_document_latency_imdb_500": {
+    "n": 500,
+    "mean_ms": 3.523,
+    "median_ms": 3.082,
+    "p95_ms": 6.095,
+    "max_ms": 16.542
+  },
+  "model_file": "models\\english_tfidf_lr.joblib"
+}

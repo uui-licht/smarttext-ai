@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+freeze.txt
+results/log_streamlit.txt
+report/*.docx
+results/log_*.txt
+!results/log_pytest_full.txt

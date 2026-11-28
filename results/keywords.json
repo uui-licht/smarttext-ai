@@ -1,0 +1,27 @@
+{
+  "generated_at": "2026-11-27T16:04:31+00:00",
+  "environment": {
+    "python": "3.11.0rc2",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "CPU only"
+  },
+  "dataset": "midas/inspec 'extraction' test split (present keyphrases from BIO tags)",
+  "matching": "exact match after lower-casing and Porter stemming",
+  "avg_gold_keyphrases": 6.55,
+  "results": {
+    "yake": {
+      "precision_at_5": 0.2004,
+      "recall_at_5": 0.1876,
+      "f1_at_5": 0.1778,
+      "documents": 496
+    },
+    "tfidf": {
+      "precision_at_5": 0.069,
+      "recall_at_5": 0.072,
+      "f1_at_5": 0.0639,
+      "documents": 496
+    }
+  }
+}

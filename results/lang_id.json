@@ -1,0 +1,467 @@
+{
+  "generated_at": "2026-11-28T17:05:04+00:00",
+  "environment": {
+    "python": "3.11.0rc2",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "CPU only"
+  },
+  "dataset": "SIB-200 test split (Davlan/sib200, FLORES-200 sentences), 204 sentences per language",
+  "systems": {
+    "fasttext": "fastText lid.176.ftz alone",
+    "no_letter_rule": "fastText + Roman Urdu layer",
+    "full": "fastText + Roman Urdu layer + Sindhi/Pashto letter rule (src/language_id.py)"
+  },
+  "languages_scored": 126,
+  "sentences_scored": 25704,
+  "unsupported_by_lid176": [
+    "ace_Arab",
+    "ace_Latn",
+    "aka_Latn",
+    "awa_Deva",
+    "ayr_Latn",
+    "bam_Latn",
+    "ban_Latn",
+    "bem_Latn",
+    "bho_Deva",
+    "bjn_Arab",
+    "bjn_Latn",
+    "bug_Latn",
+    "cjk_Latn",
+    "crh_Latn",
+    "dik_Latn",
+    "dyu_Latn",
+    "dzo_Tibt",
+    "ewe_Latn",
+    "fao_Latn",
+    "fij_Latn",
+    "fon_Latn",
+    "fur_Latn",
+    "fuv_Latn",
+    "gaz_Latn",
+    "hau_Latn",
+    "hne_Deva",
+    "ibo_Latn",
+    "kab_Latn",
+    "kac_Latn",
+    "kam_Latn",
+    "kas_Arab",
+    "kas_Deva",
+    "kbp_Latn",
+    "kea_Latn",
+    "kik_Latn",
+    "kin_Latn",
+    "kmb_Latn",
+    "knc_Arab",
+    "knc_Latn",
+    "kon_Latn",
+    "lij_Latn",
+    "lin_Latn",
+    "ltg_Latn",
+    "lua_Latn",
+    "lug_Latn",
+    "luo_Latn",
+    "lus_Latn",
+    "mag_Deva",
+    "mni_Beng",
+    "mos_Latn",
+    "mri_Latn",
+    "nqo_Nkoo",
+    "nqo_Nkoo.zip",
+    "nso_Latn",
+    "nus_Latn",
+    "nya_Latn",
+    "pag_Latn",
+    "pap_Latn",
+    "run_Latn",
+    "sag_Latn",
+    "sat_Olck",
+    "shn_Mymr",
+    "smo_Latn",
+    "sna_Latn",
+    "sot_Latn",
+    "ssw_Latn",
+    "szl_Latn",
+    "taq_Latn",
+    "taq_Tfng",
+    "tir_Ethi",
+    "tpi_Latn",
+    "tsn_Latn",
+    "tso_Latn",
+    "tum_Latn",
+    "twi_Latn",
+    "tzm_Tfng",
+    "umb_Latn",
+    "wol_Latn",
+    "xho_Latn",
+    "zul_Latn"
+  ],
+  "scoring_note": "Arabic varieties (ar/arz) and Serbo-Croatian standards (hr/bs/sr/sh) count as one answer each.",
+  "overall": {
+    "fasttext": {
+      "sentence_accuracy": 0.8342,
+      "macro_accuracy_over_languages": 0.8342,
+      "languages_at_or_above_95pct": 83,
+      "languages_below_50pct": 20
+    },
+    "no_letter_rule": {
+      "sentence_accuracy": 0.8339,
+      "macro_accuracy_over_languages": 0.8339,
+      "languages_at_or_above_95pct": 83,
+      "languages_below_50pct": 20
+    },
+    "full": {
+      "sentence_accuracy": 0.8363,
+      "macro_accuracy_over_languages": 0.8363,
+      "languages_at_or_above_95pct": 85,
+      "languages_below_50pct": 20
+    }
+  },
+  "focus_languages": {
+    "eng_Latn": {
+      "expected": "en",
+      "n": 204,
+      "accuracy_fasttext": 1.0,
+      "accuracy_no_letter_rule": 1.0,
+      "accuracy_full": 1.0,
+      "accuracy_first_4_words_no_letter_rule": 0.8971,
+      "accuracy_first_4_words_full": 0.8971,
+      "wrong_predictions": {}
+    },
+    "urd_Arab": {
+      "expected": "ur",
+      "n": 204,
+      "accuracy_fasttext": 0.9804,
+      "accuracy_no_letter_rule": 0.9804,
+      "accuracy_full": 0.9804,
+      "accuracy_first_4_words_no_letter_rule": 0.6765,
+      "accuracy_first_4_words_full": 0.6765,
+      "wrong_predictions": {
+        "pnb": 4
+      }
+    },
+    "snd_Arab": {
+      "expected": "sd",
+      "n": 204,
+      "accuracy_fasttext": 0.8137,
+      "accuracy_no_letter_rule": 0.8137,
+      "accuracy_full": 1.0,
+      "accuracy_first_4_words_no_letter_rule": 0.4314,
+      "accuracy_first_4_words_full": 0.9069,
+      "wrong_predictions": {}
+    },
+    "pan_Guru": {
+      "expected": "pa",
+      "n": 204,
+      "accuracy_fasttext": 1.0,
+      "accuracy_no_letter_rule": 1.0,
+      "accuracy_full": 1.0,
+      "accuracy_first_4_words_no_letter_rule": 1.0,
+      "accuracy_first_4_words_full": 1.0,
+      "wrong_predictions": {}
+    },
+    "pbt_Arab": {
+      "expected": "ps",
+      "n": 204,
+      "accuracy_fasttext": 0.8824,
+      "accuracy_no_letter_rule": 0.8824,
+      "accuracy_full": 0.9951,
+      "accuracy_first_4_words_no_letter_rule": 0.7206,
+      "accuracy_first_4_words_full": 0.8578,
+      "wrong_predictions": {
+        "fa": 1
+      }
+    },
+    "pes_Arab": {
+      "expected": "fa",
+      "n": 204,
+      "accuracy_fasttext": 1.0,
+      "accuracy_no_letter_rule": 1.0,
+      "accuracy_full": 1.0,
+      "accuracy_first_4_words_no_letter_rule": 0.9706,
+      "accuracy_first_4_words_full": 0.9706,
+      "wrong_predictions": {}
+    },
+    "arb_Arab": {
+      "expected": "ar",
+      "n": 204,
+      "accuracy_fasttext": 1.0,
+      "accuracy_no_letter_rule": 1.0,
+      "accuracy_full": 1.0,
+      "accuracy_first_4_words_no_letter_rule": 1.0,
+      "accuracy_first_4_words_full": 1.0,
+      "wrong_predictions": {}
+    },
+    "hin_Deva": {
+      "expected": "hi",
+      "n": 204,
+      "accuracy_fasttext": 1.0,
+      "accuracy_no_letter_rule": 1.0,
+      "accuracy_full": 1.0,
+      "accuracy_first_4_words_no_letter_rule": 0.951,
+      "accuracy_first_4_words_full": 0.951,
+      "wrong_predictions": {}
+    },
+    "ben_Beng": {
+      "expected": "bn",
+      "n": 204,
+      "accuracy_fasttext": 1.0,
+      "accuracy_no_letter_rule": 1.0,
+      "accuracy_full": 1.0,
+      "accuracy_first_4_words_no_letter_rule": 0.9902,
+      "accuracy_first_4_words_full": 0.9902,
+      "wrong_predictions": {}
+    },
+    "uig_Arab": {
+      "expected": "ug",
+      "n": 204,
+      "accuracy_fasttext": 1.0,
+      "accuracy_no_letter_rule": 1.0,
+      "accuracy_full": 1.0,
+      "accuracy_first_4_words_no_letter_rule": 0.9804,
+      "accuracy_first_4_words_full": 0.9804,
+      "wrong_predictions": {}
+    }
+  },
+  "roman_urdu_heldout": {
+    "n": 3879,
+    "accuracy_full": 0.9662,
+    "fasttext_alone_top_predictions": {
+      "en": 1903,
+      "it": 188,
+      "eo": 172,
+      "fr": 148,
+      "de": 145,
+      "fi": 111,
+      "nl": 103,
+      "ms": 90
+    },
+    "full_wrong_predictions": {
+      "en": 103,
+      "es": 5,
+      "pl": 3,
+      "de": 2,
+      "fr": 2
+    }
+  },
+  "english_news_cnn_dm_test": {
+    "cnn_test_random_2000": {
+      "n": 2000,
+      "accuracy_english": 0.9885,
+      "called_roman_urdu": 0.0105,
+      "other_predictions": {
+        "ja": 1,
+        "de": 1
+      }
+    },
+    "cnn_test_south_asia": {
+      "n": 647,
+      "accuracy_english": 0.9861,
+      "called_roman_urdu": 0.0077,
+      "other_predictions": {
+        "fr": 4
+      }
+    }
+  },
+  "sib_sentences_called_roman_urdu": {
+    "arb_Latn": 3,
+    "ltz_Latn": 2,
+    "plt_Latn": 2,
+    "afr_Latn": 1,
+    "als_Latn": 1,
+    "ces_Latn": 1,
+    "gla_Latn": 1,
+    "grn_Latn": 1,
+    "scn_Latn": 1,
+    "som_Latn": 1,
+    "swh_Latn": 1,
+    "vie_Latn": 1
+  },
+  "worst_15_languages_full": {
+    "arb_Latn": {
+      "fasttext": 0.0,
+      "no_letter_rule": 0.0,
+      "full": 0.0
+    },
+    "yue_Hant": {
+      "fasttext": 0.0,
+      "no_letter_rule": 0.0,
+      "full": 0.0
+    },
+    "mai_Deva": {
+      "fasttext": 0.0,
+      "no_letter_rule": 0.0,
+      "full": 0.0
+    },
+    "min_Arab": {
+      "fasttext": 0.0,
+      "no_letter_rule": 0.0,
+      "full": 0.0
+    },
+    "srd_Latn": {
+      "fasttext": 0.0049,
+      "no_letter_rule": 0.0049,
+      "full": 0.0049
+    },
+    "som_Latn": {
+      "fasttext": 0.0441,
+      "no_letter_rule": 0.0441,
+      "full": 0.0441
+    },
+    "lmo_Latn": {
+      "fasttext": 0.0588,
+      "no_letter_rule": 0.0588,
+      "full": 0.0588
+    },
+    "yor_Latn": {
+      "fasttext": 0.0931,
+      "no_letter_rule": 0.0931,
+      "full": 0.0931
+    },
+    "azb_Arab": {
+      "fasttext": 0.1471,
+      "no_letter_rule": 0.1471,
+      "full": 0.1471
+    },
+    "lim_Latn": {
+      "fasttext": 0.152,
+      "no_letter_rule": 0.152,
+      "full": 0.152
+    },
+    "min_Latn": {
+      "fasttext": 0.1912,
+      "no_letter_rule": 0.1912,
+      "full": 0.1912
+    },
+    "scn_Latn": {
+      "fasttext": 0.2304,
+      "no_letter_rule": 0.2304,
+      "full": 0.2304
+    },
+    "vec_Latn": {
+      "fasttext": 0.2451,
+      "no_letter_rule": 0.2451,
+      "full": 0.2451
+    },
+    "ast_Latn": {
+      "fasttext": 0.2745,
+      "no_letter_rule": 0.2745,
+      "full": 0.2745
+    },
+    "zsm_Latn": {
+      "fasttext": 0.3431,
+      "no_letter_rule": 0.3431,
+      "full": 0.3431
+    }
+  },
+  "languages_changed_by_letter_rule": {
+    "pbt_Arab": {
+      "before": 0.8824,
+      "after": 0.9951
+    },
+    "snd_Arab": {
+      "before": 0.8137,
+      "after": 1.0
+    }
+  },
+  "letter_rule_check_sib200_train_arabic_script": {
+    "acm_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "acq_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "aeb_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "ajp_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "apc_Arab": {
+      "n": 701,
+      "no_letter_rule": 0.9986,
+      "full": 0.9986
+    },
+    "arb_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "ars_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "ary_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "arz_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "azb_Arab": {
+      "n": 701,
+      "no_letter_rule": 0.1113,
+      "full": 0.1113
+    },
+    "ckb_Arab": {
+      "n": 701,
+      "no_letter_rule": 0.9971,
+      "full": 0.9971
+    },
+    "min_Arab": {
+      "n": 701,
+      "no_letter_rule": 0.0,
+      "full": 0.0
+    },
+    "pbt_Arab": {
+      "n": 701,
+      "no_letter_rule": 0.8873,
+      "full": 0.9971
+    },
+    "pes_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "prs_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "snd_Arab": {
+      "n": 701,
+      "no_letter_rule": 0.8431,
+      "full": 1.0
+    },
+    "uig_Arab": {
+      "n": 701,
+      "no_letter_rule": 1.0,
+      "full": 1.0
+    },
+    "urd_Arab": {
+      "n": 701,
+      "no_letter_rule": 0.9929,
+      "full": 0.9929
+    }
+  },
+  "latency_full_detector_per_sentence": {
+    "n": 25704,
+    "mean_ms": 3.124,
+    "median_ms": 2.807,
+    "p95_ms": 7.913,
+    "max_ms": 40.419
+  }
+}

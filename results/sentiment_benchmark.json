@@ -1,0 +1,245 @@
+{
+  "generated_at": "2026-11-27T16:41:37+00:00",
+  "environment": {
+    "python": "3.11.0rc2",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "device": "CPU only"
+  },
+  "model_load_seconds": {
+    "classical": 8.342,
+    "distilbert": 17.506
+  },
+  "torch_threads": 4,
+  "results": {
+    "sst2_validation": {
+      "avg_words": 19.5,
+      "classical": {
+        "n": 872,
+        "accuracy": 0.7878,
+        "labels": [
+          "Negative",
+          "Positive"
+        ],
+        "precision_macro": 0.7907,
+        "recall_macro": 0.7869,
+        "f1_macro": 0.7869,
+        "precision_weighted": 0.7903,
+        "recall_weighted": 0.7878,
+        "f1_weighted": 0.7871,
+        "per_class": {
+          "Negative": {
+            "precision": 0.8156,
+            "recall": 0.7336,
+            "f1": 0.7724,
+            "support": 428
+          },
+          "Positive": {
+            "precision": 0.7659,
+            "recall": 0.8401,
+            "f1": 0.8013,
+            "support": 444
+          }
+        },
+        "confusion_matrix": {
+          "rows_true_cols_pred": [
+            "Negative",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              314,
+              114
+            ],
+            [
+              71,
+              373
+            ]
+          ]
+        },
+        "latency": {
+          "n": 872,
+          "mean_ms": 2.59,
+          "median_ms": 2.443,
+          "p95_ms": 3.437,
+          "max_ms": 23.227
+        }
+      },
+      "distilbert": {
+        "n": 872,
+        "accuracy": 0.9106,
+        "labels": [
+          "Negative",
+          "Positive"
+        ],
+        "precision_macro": 0.9113,
+        "recall_macro": 0.9102,
+        "f1_macro": 0.9104,
+        "precision_weighted": 0.911,
+        "recall_weighted": 0.9106,
+        "f1_weighted": 0.9105,
+        "per_class": {
+          "Negative": {
+            "precision": 0.9248,
+            "recall": 0.8902,
+            "f1": 0.9071,
+            "support": 428
+          },
+          "Positive": {
+            "precision": 0.8978,
+            "recall": 0.9302,
+            "f1": 0.9137,
+            "support": 444
+          }
+        },
+        "confusion_matrix": {
+          "rows_true_cols_pred": [
+            "Negative",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              381,
+              47
+            ],
+            [
+              31,
+              413
+            ]
+          ]
+        },
+        "latency": {
+          "n": 872,
+          "mean_ms": 60.683,
+          "median_ms": 57.586,
+          "p95_ms": 98.447,
+          "max_ms": 143.596
+        }
+      },
+      "agreement_rate": 0.7947
+    },
+    "imdb_test_random_1000": {
+      "avg_words": 229.9,
+      "classical": {
+        "n": 1000,
+        "accuracy": 0.919,
+        "labels": [
+          "Negative",
+          "Positive"
+        ],
+        "precision_macro": 0.9192,
+        "recall_macro": 0.9189,
+        "f1_macro": 0.919,
+        "precision_weighted": 0.9191,
+        "recall_weighted": 0.919,
+        "f1_weighted": 0.919,
+        "per_class": {
+          "Negative": {
+            "precision": 0.9262,
+            "recall": 0.9095,
+            "f1": 0.9178,
+            "support": 497
+          },
+          "Positive": {
+            "precision": 0.9121,
+            "recall": 0.9284,
+            "f1": 0.9202,
+            "support": 503
+          }
+        },
+        "confusion_matrix": {
+          "rows_true_cols_pred": [
+            "Negative",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              452,
+              45
+            ],
+            [
+              36,
+              467
+            ]
+          ]
+        },
+        "latency": {
+          "n": 1000,
+          "mean_ms": 3.738,
+          "median_ms": 3.272,
+          "p95_ms": 6.162,
+          "max_ms": 50.543
+        }
+      },
+      "distilbert": {
+        "n": 1000,
+        "accuracy": 0.887,
+        "labels": [
+          "Negative",
+          "Positive"
+        ],
+        "precision_macro": 0.888,
+        "recall_macro": 0.8872,
+        "f1_macro": 0.887,
+        "precision_weighted": 0.8882,
+        "recall_weighted": 0.887,
+        "f1_weighted": 0.8869,
+        "per_class": {
+          "Negative": {
+            "precision": 0.8664,
+            "recall": 0.9135,
+            "f1": 0.8893,
+            "support": 497
+          },
+          "Positive": {
+            "precision": 0.9097,
+            "recall": 0.8608,
+            "f1": 0.8846,
+            "support": 503
+          }
+        },
+        "confusion_matrix": {
+          "rows_true_cols_pred": [
+            "Negative",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              454,
+              43
+            ],
+            [
+              70,
+              433
+            ]
+          ]
+        },
+        "latency": {
+          "n": 1000,
+          "mean_ms": 522.703,
+          "median_ms": 358.768,
+          "p95_ms": 1402.624,
+          "max_ms": 2205.276
+        }
+      },
+      "agreement_rate": 0.896
+    }
+  },
+  "nfr01_500_word_document_10_runs": {
+    "classical": {
+      "n": 10,
+      "mean_ms": 4.521,
+      "median_ms": 4.469,
+      "p95_ms": 4.894,
+      "max_ms": 5.161
+    },
+    "distilbert": {
+      "n": 10,
+      "mean_ms": 1095.081,
+      "median_ms": 1098.08,
+      "p95_ms": 1124.613,
+      "max_ms": 1126.157
+    }
+  }
+}
